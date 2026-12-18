@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.2.3",
-  "versionCode": 5,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/main/List-0.2.3-test.apk",
-  "sha256": "0011cdbe36ac49f63b25be683f67a7c384803ddd671af93600c6d440bab45833",
-  "notes": "Тема Android, поиск по тексту, открытие файлов из ZIP, извлечение страниц PDF, PDF из фото и сканер. Опционально офлайн-распознавание русского и английского с копируемым текстом."
+  "versionName": "0.2.4",
+  "versionCode": 6,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/main/List-0.2.4-test.apk",
+  "sha256": "762fa070071899e54a7974da0e9594d4f467f91ad95fe380d9af27c98defb221",
+  "notes": "Три одинаковые кнопки на главной: Открыть файл, Сканировать PDF, Собрать PDF из фото. Выбор разового файла без закрепления папки. При открытии через другое приложение Назад возвращает в него."
 }
