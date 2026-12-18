@@ -1,0 +1,8 @@
+{
+  "packageName": "ru.list.reader",
+  "versionName": "0.2.2",
+  "versionCode": 4,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/main/List-0.2.2-test.apk",
+  "sha256": "2b5187e94d88d8f7261cd0b5b936dd4e47b52c671ed13c7f5b9d15f7eaf9b4ff",
+  "notes": "Главная и Настройки без дубликатов. Встроенный браузер папок с возвратом к исходному списку и месту прокрутки."
+}
