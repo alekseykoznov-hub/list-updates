@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.2.4",
-  "versionCode": 6,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/main/List-0.2.4-test.apk",
-  "sha256": "762fa070071899e54a7974da0e9594d4f467f91ad95fe380d9af27c98defb221",
-  "notes": "Три одинаковые кнопки на главной: Открыть файл, Сканировать PDF, Собрать PDF из фото. Выбор разового файла без закрепления папки. При открытии через другое приложение Назад возвращает в него."
+  "versionName": "0.2.5",
+  "versionCode": 7,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/2288f656fb1079fd583d153a555a757f15ecdcc2/List-0.2.5-test.apk",
+  "sha256": "7daa6b280951c955fb51bdea303a988217aff30394f83ffc21980c4dac49cf87",
+  "notes": "Тестовое обновление: в открытом PDF появилась кнопка «Найти» с переходом на нужную страницу. Исправлено сохранение места при обычном повороте. Поворот и возврат в «Файлы» ещё проверяем на Android."
 }
