@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.2.7",
-  "versionCode": 9,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/0ec9192f98f055086525b816a96c93e5e51854cd/List-0.2.7-test.apk",
-  "sha256": "80d7d1059d3672d8e3f17c44405fb68f530c7303db5c25794700054ea5df4400",
-  "notes": "Тестовое обновление: листай только страницы с совпадениями, смотри номер результата и страницы. Найденный текст подсвечивается, новый запрос можно ввести прямо в читалке."
+  "versionName": "0.2.8",
+  "versionCode": 10,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/dff446cc30065dca50ff90fd97debb2dedfec4fb/List-0.2.8-test.apk",
+  "sha256": "4ee1c0bfeb2d566028fec9672ec07e61d497ac837cbd51b92ac1563d193afe11",
+  "notes": "Разметка фото и PDF: блоки кондиционеров, трасса, дренаж и питание. Масштаб, длины и перепады высоты. Экспорт PDF/JPG; исходники не меняются. Исправлен поворот фото."
 }
