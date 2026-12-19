@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.2.6",
-  "versionCode": 8,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/f38ee7b47ffae1b8771de3c24d3a5772e780b997/List-0.2.6-test.apk",
-  "sha256": "ef2fbf8d616582a136476f01094eaa7b81709a07799667c57ebdffe0bc439da4",
-  "notes": "Тестовое обновление: «Назад» возвращает к результатам поиска по PDF. Недавние обновляются сразу после открытия. В PDF компактная верхняя строка; дополнительные действия в меню."
+  "versionName": "0.2.7",
+  "versionCode": 9,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/0ec9192f98f055086525b816a96c93e5e51854cd/List-0.2.7-test.apk",
+  "sha256": "80d7d1059d3672d8e3f17c44405fb68f530c7303db5c25794700054ea5df4400",
+  "notes": "Тестовое обновление: листай только страницы с совпадениями, смотри номер результата и страницы. Найденный текст подсвечивается, новый запрос можно ввести прямо в читалке."
 }
