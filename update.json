@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.3.0",
-  "versionCode": 12,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/3106c14b7f932884eb60c30808f45d2e2ee22284/List-0.3.0-test.apk",
-  "sha256": "151fe8ffa897a19b0bc7458b4e949b2c6212aa6c20ec4961e2471a36a6570df5",
-  "notes": "Быстрый ввод метража и детали трассы, дренажа и питания. Приблизительный замер по фото на одной плоскости. Подробности в PDF и JPG."
+  "versionName": "0.3.1",
+  "versionCode": 13,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/fc22f99f9e2cd82a6e70be5990df511ada880a7d/List-0.3.1-test.apk",
+  "sha256": "d324adb1ce8d839ba6f7928cdacfc0545c5b1e385f573a3c41a9134fbb56e37e",
+  "notes": "Параметры, изменение точек и удаление доступны прямо при нажатии на линию. Метраж без слова «вручную», уточнены подписи и варианты прокладки."
 }
