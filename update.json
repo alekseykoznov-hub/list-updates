@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.2.9",
-  "versionCode": 11,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/1c3891e61dbbf09de11f6af3e6107d6bd138b96e/List-0.2.9-test.apk",
-  "sha256": "2505a93680c1e5e74842a21d2e47849c35362c7af97cdaf3a24633f20bd8c53b",
-  "notes": "Добавили индикатор загрузки обновлений: проценты, мегабайты и проверку скачанного файла перед установкой. Индикатор появится при скачивании следующих обновлений из версии 0.2.9."
+  "versionName": "0.3.0",
+  "versionCode": 12,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/3106c14b7f932884eb60c30808f45d2e2ee22284/List-0.3.0-test.apk",
+  "sha256": "151fe8ffa897a19b0bc7458b4e949b2c6212aa6c20ec4961e2471a36a6570df5",
+  "notes": "Быстрый ввод метража и детали трассы, дренажа и питания. Приблизительный замер по фото на одной плоскости. Подробности в PDF и JPG."
 }
