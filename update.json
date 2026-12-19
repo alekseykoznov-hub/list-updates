@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.2.5",
-  "versionCode": 7,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/2288f656fb1079fd583d153a555a757f15ecdcc2/List-0.2.5-test.apk",
-  "sha256": "7daa6b280951c955fb51bdea303a988217aff30394f83ffc21980c4dac49cf87",
-  "notes": "Тестовое обновление: в открытом PDF появилась кнопка «Найти» с переходом на нужную страницу. Исправлено сохранение места при обычном повороте. Поворот и возврат в «Файлы» ещё проверяем на Android."
+  "versionName": "0.2.6",
+  "versionCode": 8,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/f38ee7b47ffae1b8771de3c24d3a5772e780b997/List-0.2.6-test.apk",
+  "sha256": "ef2fbf8d616582a136476f01094eaa7b81709a07799667c57ebdffe0bc439da4",
+  "notes": "Тестовое обновление: «Назад» возвращает к результатам поиска по PDF. Недавние обновляются сразу после открытия. В PDF компактная верхняя строка; дополнительные действия в меню."
 }
