@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.2.8",
-  "versionCode": 10,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/dff446cc30065dca50ff90fd97debb2dedfec4fb/List-0.2.8-test.apk",
-  "sha256": "4ee1c0bfeb2d566028fec9672ec07e61d497ac837cbd51b92ac1563d193afe11",
-  "notes": "Разметка фото и PDF: блоки кондиционеров, трасса, дренаж и питание. Масштаб, длины и перепады высоты. Экспорт PDF/JPG; исходники не меняются. Исправлен поворот фото."
+  "versionName": "0.2.9",
+  "versionCode": 11,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/1c3891e61dbbf09de11f6af3e6107d6bd138b96e/List-0.2.9-test.apk",
+  "sha256": "2505a93680c1e5e74842a21d2e47849c35362c7af97cdaf3a24633f20bd8c53b",
+  "notes": "Добавили индикатор загрузки обновлений: проценты, мегабайты и проверку скачанного файла перед установкой. Индикатор появится при скачивании следующих обновлений из версии 0.2.9."
 }
