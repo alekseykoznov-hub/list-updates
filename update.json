@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.3.2",
-  "versionCode": 14,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/b210cf20c9ef16ac5d171066460db4b0c831417f/List-0.3.2-test.apk",
-  "sha256": "3ab8a7770d5326daa73d879d88d68fe00214b06b3cf5fa1ce1d13ca54acf940c",
-  "notes": "Поворот внутренних и наружных блоков на полный круг. После увеличения план можно сдвигать, в альбомном режиме инструменты справа."
+  "versionName": "0.3.3",
+  "versionCode": 15,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/5d1ae107b9be9148a592669a9a0a11057e11aa5e/List-0.3.3-test.apk",
+  "sha256": "e8e2d382cf78147f42e106fcc5afae1bfa733afad639144c8d496fdb92a1daf3",
+  "notes": "Разметка: м, см и мм, десятичная запятая, перемещение фото после рисования, подъём и опуск удержанием линии."
 }
