@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.3.1",
-  "versionCode": 13,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/fc22f99f9e2cd82a6e70be5990df511ada880a7d/List-0.3.1-test.apk",
-  "sha256": "d324adb1ce8d839ba6f7928cdacfc0545c5b1e385f573a3c41a9134fbb56e37e",
-  "notes": "Параметры, изменение точек и удаление доступны прямо при нажатии на линию. Метраж без слова «вручную», уточнены подписи и варианты прокладки."
+  "versionName": "0.3.2",
+  "versionCode": 14,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/b210cf20c9ef16ac5d171066460db4b0c831417f/List-0.3.2-test.apk",
+  "sha256": "3ab8a7770d5326daa73d879d88d68fe00214b06b3cf5fa1ce1d13ca54acf940c",
+  "notes": "Поворот внутренних и наружных блоков на полный круг. После увеличения план можно сдвигать, в альбомном режиме инструменты справа."
 }
