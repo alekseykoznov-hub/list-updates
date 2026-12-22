@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.3.3",
-  "versionCode": 15,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/5d1ae107b9be9148a592669a9a0a11057e11aa5e/List-0.3.3-test.apk",
-  "sha256": "e8e2d382cf78147f42e106fcc5afae1bfa733afad639144c8d496fdb92a1daf3",
-  "notes": "Разметка: м, см и мм, десятичная запятая, перемещение фото после рисования, подъём и опуск удержанием линии."
+  "versionName": "0.3.4",
+  "versionCode": 16,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/73c512e6c1e1af119e2995886e7e9063787c5382/List-0.3.4-test.apk",
+  "sha256": "21830283f5d465758a8749dfa2f4911349dc0622437dd23e1295c859188680ef",
+  "notes": "Разметка: одна закреплённая панель, плавная смена инструментов, цветовые подсказки, кнопка Готово. План сохраняет размер в портретном и альбомном режимах."
 }
