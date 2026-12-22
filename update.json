@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.3.4",
-  "versionCode": 16,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/73c512e6c1e1af119e2995886e7e9063787c5382/List-0.3.4-test.apk",
-  "sha256": "21830283f5d465758a8749dfa2f4911349dc0622437dd23e1295c859188680ef",
-  "notes": "Разметка: одна закреплённая панель, плавная смена инструментов, цветовые подсказки, кнопка Готово. План сохраняет размер в портретном и альбомном режимах."
+  "versionName": "0.3.5",
+  "versionCode": 17,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/30e02e46183c3e25f2ff0beb3e9e1b4e94411a1f/List-0.3.5-test.apk",
+  "sha256": "8f9a7368f89d8f5170453722ac483801a3c3f8e2dc4f8f047996e993877a9621",
+  "notes": "Новый интерфейс библиотеки, PDF и разметки. Расчёты трасс, дренажа и питания по Проге v14, привязка к блокам, отверстия, раздельные линии, итоговая ведомость и экспорт PDF, PNG, JPEG."
 }
