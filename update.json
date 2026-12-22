@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.3.5",
-  "versionCode": 17,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/30e02e46183c3e25f2ff0beb3e9e1b4e94411a1f/List-0.3.5-test.apk",
-  "sha256": "8f9a7368f89d8f5170453722ac483801a3c3f8e2dc4f8f047996e993877a9621",
-  "notes": "Новый интерфейс библиотеки, PDF и разметки. Расчёты трасс, дренажа и питания по Проге v14, привязка к блокам, отверстия, раздельные линии, итоговая ведомость и экспорт PDF, PNG, JPEG."
+  "versionName": "0.3.6",
+  "versionCode": 18,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/01148132ca297b80fb80b821e58c5c2a78001620/List-0.3.6-test.apk",
+  "sha256": "0d2e65bd8e16753005b5eec2c08a755ab9cb4602e949102bf2c5e1b54497ce32",
+  "notes": "Повторное открытие файлов из Telegram и других приложений: локальные копии с лимитом 200 МБ, отключение и очистка копий в настройках."
 }
