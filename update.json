@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.3.10",
-  "versionCode": 22,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/616cb079253b8f65d41b85e01b7cc4971b1fea19/List-0.3.10.apk",
-  "sha256": "8517b2b32fffd614b0f14738ec683815e1ebc49d7e935933bc28cf50b11f9540",
-  "notes": "Очистка памяти без прежних лимитов анализа, массовый выбор точных дубликатов с сохранением копии, выбор всей страницы, сортировка по размеру, просмотр по нажатию. Системная корзина с подтверждением. Очистка перенесена в компактные настройки, канал обновлений скрыт, тихая проверка раз в сутки."
+  "versionName": "0.3.11",
+  "versionCode": 23,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/46460773585f4e23404dd9ad8506c9186cbd60c4/List-0.3.11.apk",
+  "sha256": "9c61f082c507d1b75b2ae1dedd1547587cf4694cde60a8658d9d0e8fc222a1c1",
+  "notes": "Локальная передача выбранного файла по Wi-Fi. Маяк ТВ 2 встроен для однокнопочной отправки."
 }
