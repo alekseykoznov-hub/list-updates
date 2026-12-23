@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.3.7",
-  "versionCode": 19,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/5650b762595874d83915366b665f649df74bd5e4/List-0.3.7.apk",
-  "sha256": "effce8d100ccf4f461c933995f86b360a6c2c3686eff70617f56eba00902a6f5",
-  "notes": "Новые реалистичные блоки кондиционеров, миниатюры и порядок PDF, объединение PDF, улучшения чтения, поиска, сканера и разметки, подпись от руки, проверка экспортов и защита оригиналов."
+  "versionName": "0.3.8",
+  "versionCode": 20,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/a9ca4792d05648ca14b456c603a2a3c6136b4e30/List-0.3.8.apk",
+  "sha256": "f43920ce12640d1d4d296e2531b7ca6e31e2fca5d674822ffdf9ded4d02e74fe",
+  "notes": "Новая синяя панель разметки, светлая и тёмная темы, компактная главная и PDF, лупа показывает нанесённые элементы, улучшены ввод длины и история. Расчёты и оригиналы документов сохранены."
 }
