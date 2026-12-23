@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.3.8",
-  "versionCode": 20,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/a9ca4792d05648ca14b456c603a2a3c6136b4e30/List-0.3.8.apk",
-  "sha256": "f43920ce12640d1d4d296e2531b7ca6e31e2fca5d674822ffdf9ded4d02e74fe",
-  "notes": "Новая синяя панель разметки, светлая и тёмная темы, компактная главная и PDF, лупа показывает нанесённые элементы, улучшены ввод длины и история. Расчёты и оригиналы документов сохранены."
+  "versionName": "0.3.9",
+  "versionCode": 21,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/032c8c1950c5c6c7108d6fbbe8e263530cd0123b/List-0.3.9.apk",
+  "sha256": "08aaa0956dbd15272f7cae40144f1951f0317660c944dad46258f2c702b73fea",
+  "notes": "Очистка памяти: точные дубликаты, похожие фото, скриншоты, медиа мессенджеров, крупные видео и просмотр выбранной папки документов. Анализ на телефоне; ручной выбор, защита избранного и подтверждение системной корзины Android 11+. Прежние функции сохранены."
 }
