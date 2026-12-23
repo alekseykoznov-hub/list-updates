@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.3.6",
-  "versionCode": 18,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/01148132ca297b80fb80b821e58c5c2a78001620/List-0.3.6-test.apk",
-  "sha256": "0d2e65bd8e16753005b5eec2c08a755ab9cb4602e949102bf2c5e1b54497ce32",
-  "notes": "Повторное открытие файлов из Telegram и других приложений: локальные копии с лимитом 200 МБ, отключение и очистка копий в настройках."
+  "versionName": "0.3.7",
+  "versionCode": 19,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/5650b762595874d83915366b665f649df74bd5e4/List-0.3.7.apk",
+  "sha256": "effce8d100ccf4f461c933995f86b360a6c2c3686eff70617f56eba00902a6f5",
+  "notes": "Новые реалистичные блоки кондиционеров, миниатюры и порядок PDF, объединение PDF, улучшения чтения, поиска, сканера и разметки, подпись от руки, проверка экспортов и защита оригиналов."
 }
