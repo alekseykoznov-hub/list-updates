@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.3.11",
-  "versionCode": 23,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/46460773585f4e23404dd9ad8506c9186cbd60c4/List-0.3.11.apk",
-  "sha256": "9c61f082c507d1b75b2ae1dedd1547587cf4694cde60a8658d9d0e8fc222a1c1",
-  "notes": "Локальная передача выбранного файла по Wi-Fi. Маяк ТВ 2 встроен для однокнопочной отправки."
+  "versionName": "0.3.12",
+  "versionCode": 24,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/9b8df7a0786f16f1edaa83509f2adf4ed0c8acbb/List-0.3.12.apk",
+  "sha256": "a9543ead9064f752841b65e8d2e8cc84f2cc42afc3f43e9777172fd0dfdf7a01",
+  "notes": "Компактная раскрываемая панель разметки; подтверждение выбранной партии удержанием."
 }
