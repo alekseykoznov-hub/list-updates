@@ -1,0 +1,33 @@
+name: Assemble signed List 0.3.15
+on:
+  push:
+    branches:
+      - release/list-0315-approval
+    paths:
+      - List-0.3.15.part-02
+permissions:
+  contents: write
+jobs:
+  assemble:
+    if: github.ref == 'refs/heads/release/list-0315-approval'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: release/list-0315-approval
+      - name: Verify exact locally signed APK and publish to staging branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(wc -c < List-0.3.15.part-00)" = 23068672
+          test "$(wc -c < List-0.3.15.part-01)" = 23068672
+          test "$(wc -c < List-0.3.15.part-02)" = 17284673
+          cat List-0.3.15.part-00 List-0.3.15.part-01 List-0.3.15.part-02 > List-0.3.15.apk
+          test "$(wc -c < List-0.3.15.apk)" = 63422017
+          echo '66dc0bcee8f1d73e63a85bcf56f0f75f825211be94cf17c38970d1cebfcad86e  List-0.3.15.apk' | sha256sum -c -
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- List-0.3.15.apk
+          git commit -m 'Stage exact signed List 0.3.15 APK'
+          git push origin HEAD:refs/heads/release/list-0315-approval
