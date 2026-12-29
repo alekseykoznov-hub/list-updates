@@ -2,7 +2,7 @@ name: Assemble signed List 0.3.13
 on:
   push:
     branches: ['release/list-0313-voice']
-    paths: ['List-0.3.13.part-*']
+    paths: ['List-0.3.13.part-02']
 permissions:
   contents: write
 jobs:
