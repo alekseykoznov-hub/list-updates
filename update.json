@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.3.14",
-  "versionCode": 26,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/702ebd8faa00fbd449a4a5fd9fabd17fb03fd424/List-0.3.14.apk",
-  "sha256": "391c394d63da26c20dbb2b731ee898061834e8d72689a886f58ef6530396749f",
-  "notes": "Голосовые заметки: сохранение аудио при ошибке, прослушивание, повторное распознавание и диагностика микрофона. Без интернета."
+  "versionName": "0.3.15",
+  "versionCode": 27,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/2535cb1f9a81185fcc820df3c896a75b15496ccd/List-0.3.15.apk",
+  "sha256": "66dc0bcee8f1d73e63a85bcf56f0f75f825211be94cf17c38970d1cebfcad86e",
+  "notes": "Голосовые заметки: один вход, ручной текст, запись по отдельной кнопке, сохранение черновика и аудио до утверждения. Аудио после сохранения — по выбору."
 }
