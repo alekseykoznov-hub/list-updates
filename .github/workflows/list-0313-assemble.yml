@@ -1,0 +1,28 @@
+name: Assemble signed List 0.3.13
+on:
+  push:
+    branches: ['release/list-0313-voice']
+    paths: ['List-0.3.13.part-*']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: release/list-0313-voice
+          fetch-depth: 1
+      - name: Verify and reconstruct the signed APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat List-0.3.13.part-00 List-0.3.13.part-01 List-0.3.13.part-02 > List-0.3.13.apk
+          test "$(stat -c %s List-0.3.13.apk)" = 63405633
+          echo 'ed03991b38a4306a86b9d6a0cd4d81f158eab462ac8cbebf995900efa99620e4  List-0.3.13.apk' | sha256sum -c -
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- List-0.3.13.apk
+          git commit -m 'Assemble verified signed List 0.3.13 APK'
+          git push origin HEAD:refs/heads/release/list-0313-voice
