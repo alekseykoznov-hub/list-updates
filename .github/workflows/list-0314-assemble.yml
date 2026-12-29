@@ -1,0 +1,27 @@
+name: Assemble signed List 0.3.14
+on:
+  push:
+    branches: ['release/list-0314-voice-repair']
+    paths: ['List-0.3.14.part-02']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify assembled signed APK
+        run: |
+          set -eu
+          test "$(stat -c%s List-0.3.14.part-00)" = 23068672
+          test "$(stat -c%s List-0.3.14.part-01)" = 23068672
+          test "$(stat -c%s List-0.3.14.part-02)" = 17297160
+          cat List-0.3.14.part-00 List-0.3.14.part-01 List-0.3.14.part-02 > List-0.3.14.apk
+          test "$(stat -c%s List-0.3.14.apk)" = 63434504
+          echo '391c394d63da26c20dbb2b731ee898061834e8d72689a886f58ef6530396749f  List-0.3.14.apk' | sha256sum -c -
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- List-0.3.14.apk
+          git commit -m 'Assemble verified signed List 0.3.14'
+          git push origin HEAD:release/list-0314-voice-repair
