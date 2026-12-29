@@ -1,8 +1,8 @@
 {
   "packageName": "ru.list.reader",
-  "versionName": "0.3.13",
-  "versionCode": 25,
-  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/fb923521ca152bdff5228f9f6f56526ebf52b1f7/List-0.3.13.apk",
-  "sha256": "ed03991b38a4306a86b9d6a0cd4d81f158eab462ac8cbebf995900efa99620e4",
-  "notes": "Голосовые заметки: распознавание речи на устройстве, редактирование, сохранение и отправка текста. Работает без интернета."
+  "versionName": "0.3.14",
+  "versionCode": 26,
+  "apkUrl": "https://raw.githubusercontent.com/alekseykoznov-hub/list-updates/702ebd8faa00fbd449a4a5fd9fabd17fb03fd424/List-0.3.14.apk",
+  "sha256": "391c394d63da26c20dbb2b731ee898061834e8d72689a886f58ef6530396749f",
+  "notes": "Голосовые заметки: сохранение аудио при ошибке, прослушивание, повторное распознавание и диагностика микрофона. Без интернета."
 }
